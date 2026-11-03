@@ -15,7 +15,7 @@
 			<key>cell</key>
 			<string>PSGroupCell</string>
 			<key>footerText</key>
-			<string>Circular status bar widgets on the home screen. Tap a ring for an alternate readout. Wi-Fi, Bluetooth and Airplane Mode cannot be switched from here; the connectivity ring shows their state. Changes apply immediately; if nothing changes, force-close and reopen Nyxian.</string>
+			<string>Circular status bar. Tap a ring for an alternate readout.</string>
 			<key>label</key>
 			<string>RingBar</string>
 		</dict>
